@@ -1,5 +1,11 @@
 # SGLang public APIs
 
+# MUSA adapter: import torchada to enable CUDA code to run on Moore Threads GPUs
+try:
+    import torchada
+except ImportError:
+    pass
+
 # Frontend Language APIs
 from sglang.global_config import global_config
 from sglang.lang.api import (
